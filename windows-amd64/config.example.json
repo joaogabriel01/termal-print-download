@@ -1,0 +1,23 @@
+{
+  "backend_url": "https://api.example.com/api",
+  "poll_interval_ms": 3000,
+  "agents": [
+    {
+      "tenant_slug": "tenant-slug",
+      "agent_token": "replace-with-comanda-agent-token",
+      "printer": {
+        "mode": "tcp_9100",
+        "host": "192.168.1.50",
+        "port": 9100
+      }
+    },
+    {
+      "tenant_slug": "tenant-slug",
+      "agent_token": "replace-with-cupom-agent-token",
+      "printer": {
+        "mode": "windows_spooler",
+        "name": "Caixa USB"
+      }
+    }
+  ]
+}
